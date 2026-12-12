@@ -12,7 +12,7 @@ int main(){
     }
     str1[i]=' ';
     i++;
-    while(str1[j] != '\0'){
+    while(str2[j] != '\0'){
         str1[i]=str2[j];
         i++;
         j++;
